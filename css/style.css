@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.one {
+  background: teal;
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  padding-top: 35px;
+}
+
+.two {
+  background: teal;
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  padding-top: 35px;
+}
+
+button {
+  padding: 15px 20px;
+  font-size: 30px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-weight: 700;
+}
+
+span {
+  font-size: 50px;
+  color: white;
+  font-weight: 700;
+  padding: 15px 20px;
+  background: tomato;
+  border-radius: 10px;
+}
+
+.counter {
+  font-size: 50px;
+  color: white;
+  font-weight: 700;
+  padding: 15px 20px;
+  background: tomato;
+  border-radius: 10px;
+  width: 400px;
+  margin: 20px auto;
+}
